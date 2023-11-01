@@ -1,3 +1,4 @@
+
 Dit deeltaak hoort bij gedragscriteria (1.4.3)
 
 > **Bedenkt en implementeert eenvoudige frontend code en gebruikt daarbij de fundamentele principes van het web.**
@@ -5,8 +6,9 @@ Dit deeltaak hoort bij gedragscriteria (1.4.3)
 
 # Analyseren
 
-Ik ga in dit opdracht de gegeven layouts proberen na te doen met gebruik van grid en flexbox in CSS. Dit word gedaan om meer over grids en flexboxes te leren en oefen ze te gebruiken bij het maken van de website layout. 
-![](https://github.com/fdnd-task/layout-in-css/blob/main/src/assets/layouts.png)
+Ik ga in dit opdracht de gegeven layouts proberen na te doen met gebruik van grid en flexbox in CSS. Dit word gedaan om meer over grids en flexboxes te leren en oefen ze te gebruiken bij het maken van de website layout.  
+
+![](https://github.com/fdnd-task/layout-in-css/blob/main/src/assets/layouts.png).
 
 # Ontwerpen
 
