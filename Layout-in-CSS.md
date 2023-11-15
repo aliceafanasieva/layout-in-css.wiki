@@ -44,11 +44,12 @@ basic-layout-9
 
 # Bouwen
 
-basic-layout-1
+basic-layout-1  
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/06bd6cd8-5405-48dc-a782-1a36e4eff83c">
 
 
-basic-layout-2
-
+basic-layout-2  
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/ef9e4f12-f300-47c6-8d64-cfba8a0f7a47">
 
 basic-layout-3  
 
@@ -60,7 +61,10 @@ basic-layout-4
 <img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/f42d86f6-e6f1-4e81-a659-fd53acdb1d50">
 
 
-basic-layout-5
+basic-layout-5  
+
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/639366f1-47e6-44df-80ca-c526ca185257">
+
 
 
 basic-layout-6
