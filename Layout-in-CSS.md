@@ -42,25 +42,38 @@ basic-layout-8
 
 basic-layout-9
 
-### Advanced layout
+# Bouwen
 
-advanced-layout-1
+basic-layout-1
 
-advanced-layout-2
 
-advanced-layout-3
+basic-layout-2
 
-advanced-layout-4
 
-advanced-layout-5
+basic-layout-3  
 
-advanced-layout-6
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/322256af-0d33-4e09-adfc-90fe18b50967">
 
-advanced-layout-7
 
-advanced-layout-8
+basic-layout-4  
 
-advanced-layout-9
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/f42d86f6-e6f1-4e81-a659-fd53acdb1d50">
+
+
+basic-layout-5
+
+
+basic-layout-6
+
+
+basic-layout-7
+
+
+basic-layout-8
+
+
+basic-layout-9
+
 
 
 
