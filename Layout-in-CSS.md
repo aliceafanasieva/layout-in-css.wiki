@@ -15,32 +15,24 @@ Ik ga in dit opdracht de gegeven layouts proberen na te doen met gebruik van gri
 ## Breakdown schetsen:
 
 ### Basic layout
+<details><summary>Basic layout schetsen</summary>  
+  
+### Layout 1  
 
-basic-layout-1
+![IMG_5639-1 Medium](https://github.com/aliceafanasieva/layout-in-css/assets/66431299/61034618-c9db-4b38-84a4-ca6076fdd05c)  
 
+### Layout 2, 3  
 
-basic-layout-2
+![IMG_5636 Medium](https://github.com/aliceafanasieva/layout-in-css/assets/66431299/bd95617c-95f8-40ff-89dd-f1cd91d4fb87)  
 
+### Layout 4, 5, 6  
+![IMG_5637 Medium](https://github.com/aliceafanasieva/layout-in-css/assets/66431299/2b4df68a-0bfd-4720-8d15-600d2f94b943)
 
-basic-layout-3
+### Layout 7, 8, 9  
 
+![IMG_5638 Medium](https://github.com/aliceafanasieva/layout-in-css/assets/66431299/d77ee57a-4d7c-4cf4-baee-8fe3b6904221)  
 
-basic-layout-4
-
-
-basic-layout-5
-
-
-basic-layout-6
-
-
-basic-layout-7
-
-
-basic-layout-8
-
-
-basic-layout-9
+</details>
 
 # Bouwen
 
