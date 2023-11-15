@@ -66,8 +66,8 @@ basic-layout-5
 <img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/639366f1-47e6-44df-80ca-c526ca185257">
 
 
-
-basic-layout-6
+basic-layout-6  
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/6abdda77-3faa-4443-a28d-d4fd9512e41f">
 
 
 basic-layout-7
