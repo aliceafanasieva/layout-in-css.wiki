@@ -70,14 +70,16 @@ basic-layout-6
 <img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/6abdda77-3faa-4443-a28d-d4fd9512e41f">
 
 
-basic-layout-7
+basic-layout-7  
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/7d10c846-3ec2-4f58-9abf-dd0374ca4687">
 
 
-basic-layout-8
+basic-layout-8  
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/044db921-1531-41db-833b-0b75520e67f9">
 
 
-basic-layout-9
-
+basic-layout-9  
+<img width="546" alt="image" src="https://github.com/aliceafanasieva/layout-in-css/assets/66431299/c6285bb5-d815-48a1-b410-92747966bdab">
 
 
 
